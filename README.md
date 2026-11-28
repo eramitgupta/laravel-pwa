@@ -12,12 +12,6 @@
 
 </div>
 
-<!-- saas-laravel:start -->
-
-> Sponsored by [SaaS Laravel](https://saas-laravel.com/?utm_source=github&utm_medium=readme&utm_campaign=laravel-pwa), a Laravel 13 starter kit for multi-tenant SaaS apps with a database per tenant.
-
-<!-- saas-laravel:end -->
-
 Laravel PWA is a package designed to seamlessly integrate Progressive Web Application (PWA) functionality into your Laravel projects. With this package, you can easily configure, update the manifest, and register service workers, enabling any Laravel app to function as a PWA.
 
 <!-- saas-laravel:start -->
